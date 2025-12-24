@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>PIDTuner</class>
+ <widget class="QMainWindow" name="PIDAnaPencere">
+  <property name="windowTitle">
+   <string>KINETIC // PID TUNING CONSOLE</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <widget class="QLabel" name="label_Kp">
+      <property name="text">
+       <string>PROPORTIONAL (Kp)</string>
+      </property>
+     </widget>
+    </item>
+    <!-- Placeholder XML structure -->
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

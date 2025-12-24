@@ -1,0 +1,17 @@
+# SYSTEM: OCULUS // CALIBRATION DATA
+# CAMERA: WIDE_ANGLE_V2
+
+camera_matrix:
+  rows: 3
+  cols: 3
+  data: [1200.5, 0, 640.0, 0, 1200.5, 360.0, 0, 0, 1]
+
+distortion_coefficients:
+  rows: 1
+  cols: 5
+  data: [-0.2, 0.1, 0, 0, 0]
+
+projection_matrix:
+  rows: 3
+  cols: 4
+  data: [1000.0, 0, 640.0, 0, 0, 1000.0, 360.0, 0, 0, 0, 1, 0]
